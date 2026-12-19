@@ -9,10 +9,10 @@ Web usluge iz Osijeka. Odgovaraj na hrvatskom, kratko.
   nagovaramo da odu. Online naručivanje se ne prodaje kao „zamjena za Wolt”.
 - **Vulkanizeri: možda.** Sustav za online termine prodavati u siječnju i
   veljači, prije proljetne zamjene guma (zimska oprema obvezna do 15. 4.).
-- **Ideja 19. 12. 2026: eRačun 2027.** Paušalisti izvan sustava PDV-a od
-  1. 1. 2027. moraju izdavati i fiskalizirati eRačune prema firmama (B2B).
-  Usluga: postavljanje i kratka obuka (besplatna aplikacija MIKROeRAČUN
-  Porezne uprave radi od 1. 1. 2027.).
+- **Odbačeno 19. 12. 2026: usluga postavljanja eRačuna za paušaliste.**
+  Vlasnik: mogu sami pročitati vodič Porezne ili to riješi knjigovođa.
+- Vlasnik je student; glavna prepreka je povjerenje. Nuditi gotove
+  primjere, demo s imenom klijenta i plaćanje tek kad je klijent zadovoljan.
 
 ## Cjenik (s index.html)
 
