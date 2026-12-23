@@ -1,3 +1,14 @@
-window.TOKENS={color:{bg:'#0f0b09',panel:'#1c1613',phone:'#000000',line:'#4a3f36',line2:'#3a312a',text:'#f5efe6',accent:'#d4a95f',onAccent:'#15100c'},
-font:{head:'Liberation Serif',headWeight:700,body:'Liberation Sans',bodyWeight:400,files:[]},screen:{w:390,h:844},
-img:{hero:'assets/_ph.png',menu:'assets/_ph.png',order:'assets/_ph.png'},scroll:{count:1,pattern:'assets/_ph.png'},dish:{x:20,y:380,w:350}};
+/* Colours and font families are the demo's own (site-en/css/varijable.css). */
+window.TOKENS = {
+  color: { bg: '#171310', panel: '#262019', phone: '#100d0b', line: '#3a3128', text: '#f3ede3', muted: '#b9ac98', accent: '#d6ab63', onAccent: '#171310' },
+  font: { head: 'Georgia', headWeight: 700, headTracking: -.03, body: 'Roboto', bodyWeight: 400, files: [
+    { family: 'Georgia', src: 'assets/fonts/georgiab.ttf', weight: '700' },
+    { family: 'Roboto', src: 'assets/fonts/roboto-latin-400-normal.woff2', weight: '400' },
+    { family: 'Roboto', src: 'assets/fonts/roboto-latin-500-normal.woff2', weight: '500' } ] },
+  screen: { w: 390, h: 844 },
+  img: { hero: 'assets/hero.webp', menu: 'assets/menu.webp', book1: 'assets/book1.webp', book2: 'assets/book2.webp', dish: 'assets/dish.webp' },
+  scroll: { count: 73, pattern: 'assets/scroll/%.webp' },
+  /* framings inside the real screens, css px */
+  dish: { from: { x: 189.8, y: 222.7, w: 195 }, to: { x: 192.3, y: 227.2, w: 190 } },
+  book: { from: { x: 0, y: 128, w: 390 }, to: { x: 6, y: 134, w: 378 } },
+};
